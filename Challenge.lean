@@ -12,8 +12,7 @@ noncomputable section
 open MeasureTheory
 open scoped Topology
 namespace VenMask
-def UnitSphere := {q : ℝ × ℝ × ℝ // q.1^2 + q.2.1^2 + q.2.2^2 = 1}
-deriving instance TopologicalSpace, MeasurableSpace for UnitSphere
+abbrev UnitSphere := {q : ℝ × ℝ × ℝ // q.1^2 + q.2.1^2 + q.2.2^2 = 1}
 
 def energy (u : ℝ) : ℝ := (1-u^2)^2
 
