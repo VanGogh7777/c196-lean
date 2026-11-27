@@ -1,0 +1,48 @@
+name = "VenNullClockPrivatePalomar"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "VenProofs"
+roots = ["LeanPool.VenNullClock.VenMask.SphereModel", "LeanPool.VenNullClockRate.Geometry", "LeanPool.VenNullClockRate.Filter", "LeanPool.VenNullClockRate.Layer", "LeanPool.VenNullClockRate.Pole", "LeanPool.VenNullClockRate.Finite", "LeanPool.VenNullClockRate.Lower", "LeanPool.VenNullClockRate.Witness", "LeanPool.VenNullClock.VenSplit.Model", "LeanPool.VenNullClock.VenSplit.Proof", "LeanPool.VenNullClock.VenMask.Model", "LeanPool.VenNullClock.VenMask.Proof", "LeanPool.VenNullClock.VenMask.Angular", "LeanPool.VenNullClock.VenMask.Sphere"]
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "AuditNative"
+
+[[lean_lib]]
+name = "AuditRate"
+
+[[lean_lib]]
+name = "ChallengeSplit"
+
+[[lean_lib]]
+name = "SolutionSplit"
+
+[[lean_lib]]
+name = "AuditSplit"
+
+[[lean_lib]]
+name = "ChallengeMask"
+
+[[lean_lib]]
+name = "SolutionMask"
+
+[[lean_lib]]
+name = "AuditMask"

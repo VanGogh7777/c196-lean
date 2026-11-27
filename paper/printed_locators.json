@@ -1,0 +1,278 @@
+{
+  "sec:intro": [
+    "1",
+    1
+  ],
+  "sec:model": [
+    "2",
+    2
+  ],
+  "eq:shapes": [
+    "1",
+    2
+  ],
+  "eq:profiles": [
+    "2",
+    2
+  ],
+  "eq:layers": [
+    "3",
+    2
+  ],
+  "eq:distance": [
+    "4",
+    2
+  ],
+  "thm:lower": [
+    "1",
+    2
+  ],
+  "eq:separation": [
+    "5",
+    2
+  ],
+  "eq:lower": [
+    "6",
+    2
+  ],
+  "thm:witness": [
+    "2",
+    2
+  ],
+  "eq:witness": [
+    "7",
+    2
+  ],
+  "sec:proof": [
+    "3",
+    2
+  ],
+  "lem:finite": [
+    "3",
+    2
+  ],
+  "eq:finite": [
+    "8",
+    2
+  ],
+  "eq:cap": [
+    "9",
+    3
+  ],
+  "eq:tiltconstants": [
+    "10",
+    3
+  ],
+  "eq:density": [
+    "11",
+    3
+  ],
+  "eq:densitybounds": [
+    "12",
+    3
+  ],
+  "eq:capmass": [
+    "13",
+    3
+  ],
+  "eq:filter": [
+    "14",
+    3
+  ],
+  "eq:filterbounds": [
+    "15",
+    3
+  ],
+  "eq:filtered": [
+    "16",
+    3
+  ],
+  "eq:coefficients": [
+    "17",
+    3
+  ],
+  "eq:amplification": [
+    "18",
+    3
+  ],
+  "eq:poleintegral": [
+    "19",
+    3
+  ],
+  "eq:finiteconstants": [
+    "20",
+    3
+  ],
+  "eq:kchoice": [
+    "21",
+    3
+  ],
+  "eq:tailsmall": [
+    "22",
+    3
+  ],
+  "eq:directlower": [
+    "23",
+    3
+  ],
+  "sec:split": [
+    "4",
+    3
+  ],
+  "eq:projectionlaw": [
+    "24",
+    4
+  ],
+  "eq:splitclock": [
+    "25",
+    4
+  ],
+  "eq:splitcontrast": [
+    "26",
+    4
+  ],
+  "thm:split": [
+    "4",
+    4
+  ],
+  "eq:margin": [
+    "27",
+    4
+  ],
+  "eq:readerror": [
+    "28",
+    4
+  ],
+  "eq:mismatch": [
+    "29",
+    4
+  ],
+  "eq:calibrationerror": [
+    "30",
+    4
+  ],
+  "fig:controls": [
+    "1",
+    5
+  ],
+  "sec:upper": [
+    "5",
+    5
+  ],
+  "prop:upper": [
+    "5",
+    5
+  ],
+  "eq:upper": [
+    "31",
+    5
+  ],
+  "eq:tailupper": [
+    "32",
+    5
+  ],
+  "eq:Delta": [
+    "33",
+    5
+  ],
+  "eq:twosided": [
+    "34",
+    5
+  ],
+  "sec:finite_menu": [
+    "6",
+    5
+  ],
+  "prop:exactmenu": [
+    "6",
+    5
+  ],
+  "tab:acquisition": [
+    "1",
+    6
+  ],
+  "prop:local": [
+    "7",
+    6
+  ],
+  "eq:localweight": [
+    "35",
+    6
+  ],
+  "sec:physical": [
+    "7",
+    7
+  ],
+  "eq:physicalclock": [
+    "36",
+    7
+  ],
+  "eq:focusing": [
+    "37",
+    7
+  ],
+  "eq:middle": [
+    "38",
+    7
+  ],
+  "sec:formal": [
+    "8",
+    7
+  ],
+  "app:upper": [
+    "A",
+    8
+  ],
+  "eq:nu": [
+    "39",
+    8
+  ],
+  "eq:liftweights": [
+    "40",
+    8
+  ],
+  "eq:lift": [
+    "41",
+    8
+  ],
+  "eq:extrapolation": [
+    "42",
+    8
+  ],
+  "eq:pk": [
+    "43",
+    8
+  ],
+  "eq:wk": [
+    "44",
+    8
+  ],
+  "eq:wkbound": [
+    "45",
+    8
+  ],
+  "eq:cancel": [
+    "46",
+    8
+  ],
+  "eq:remainder": [
+    "47",
+    8
+  ],
+  "eq:upperfull": [
+    "48",
+    9
+  ],
+  "app:constants": [
+    "B",
+    9
+  ],
+  "eq:explicit1": [
+    "49",
+    9
+  ],
+  "eq:explicit2": [
+    "50",
+    9
+  ]
+}

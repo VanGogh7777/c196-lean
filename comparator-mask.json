@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ChallengeMask",
+  "solution_module": "SolutionMask",
+  "theorem_names": [
+    "VenMask.sphere_local_masking"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

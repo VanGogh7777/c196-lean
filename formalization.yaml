@@ -1,0 +1,123 @@
+version: v0.4
+project:
+  name: Quantitative and calibrated finite-read statements for null-clock scans
+  description: For an integrable floored scalar observation model, the package proves a lower masking
+    rate, an actual separating read, a finite-layer estimate under the continuum error envelope, a calibrated
+    three-read certificate, and local finite-menu masking at a nonaligned reference.
+  authors:
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MP
+  - gr-qc
+  msc2020:
+  - 83C05
+  - 28A25
+  - 03B35
+sources:
+- title: 'Two-layer limits for null-clock scans with hidden focusing: quantitative separation and a calibrated
+    three-read certificate'
+  type: original-proof
+  relationship: other
+  note: The Apache-2.0 manuscript states the lower rate and witness, the finite-layer estimate, the calibrated
+    three-read certificate, and local finite-menu masking.
+  authors:
+  - name: Mark Gladden
+  location: C196 v0.3 pp. 2, 4, and 6, Theorem 1, Corollary 2, Lemma 3, Theorem 4, and Proposition 7.
+- title: An algebraic quantization of gravity from the null cone
+  authors:
+  - name: Venkatesa Chandrasekaran
+  type: preprint
+  id: https://arxiv.org/abs/2611.34924v1
+  location: https://arxiv.org/abs/2611.34924v1
+  relationship: background
+  note: Eqs. (3.26a–d) and (3.27–28) motivate the focusing and affine-clock observable. The comparison
+    covers classical scalar integrals.
+- title: 'Weighted Finite Laplace Transform Operator: Spectral Analysis and Quality of Approximation by
+    its Eigenfunctions'
+  authors:
+  - name: NourElHouda Bourguiba
+  - name: Abderrazek Karoui
+  type: preprint
+  id: https://arxiv.org/abs/1804.05207v1
+  location: https://arxiv.org/abs/1804.05207v1
+  relationship: background
+  note: Spectral-decay context for the exponential kernel on finite intervals. The C196 bound uses the
+    specific spherical energy functions and positive budget-constrained profiles.
+- title: Divergences Induced by the Cumulant and Partition Functions of Exponential Families and Their
+    Deformations Induced by Comparative Convexity
+  authors:
+  - name: Frank Nielsen
+  type: article
+  id: https://doi.org/10.3390/e26030193
+  location: Section 4, Proposition 5
+  relationship: background
+  note: Midpoint Jensen-gap background for the exponential square in the three-read configuration.
+- title: 'The multidimensional truncated moment problem: The moment cone'
+  authors:
+  - name: Philipp J. di Dio
+  - name: Konrad Schmüdgen
+  type: article
+  id: https://doi.org/10.1016/j.jmaa.2022.126066
+  location: arXiv:1809.00584v1
+  relationship: background
+  note: Finite positive moment cone context for the finite-menu problem. The local masking proof uses
+    the specific spherical exponential image and Gram system.
+related_formalizations: []
+status:
+  scope: Separate rate, common-profile calibrated three-read and local nonaligned finite-menu results
+    in the classical scalar observation model, with their own measure and integrability assumptions.
+  sorry_count: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6.2 Astra Ultra
+    framework: OpenAI Codex and Lean 4
+  notes: Mark Gladden directed the work. AI produced the Lean proofs. Canonical proof bytes and the producer's
+    reviewed Challenge are separately bound.
+fidelity:
+  divergences: The finite-layer estimate retains the continuum DataClose premise. The calibrated theorem
+    assumes the projection moment law, one shared profile, calibrated controls, and integrability. The
+    local masking result starts near a nonaligned fixed reference. Geometry, acquisition and spacetime
+    interpretations have separate scope.
+review:
+  status: Locally validated for submission
+  reviewers: []
+  notes: Three standalone configurations passed the local Palomar source gate and stock Lean and NanoDa
+    comparisons. The archived manuscript and proof statements were reviewed for fidelity.
+alignment:
+  statements:
+  - source: C196 v0.3, §2.2, p. 2, Theorem 1 Eq. (6)
+    lean: VenRate.lower_masking_rate
+    module: Solution
+    status: proved
+  - source: C196 v0.3, §2.2, p. 2, Corollary 2 Eq. (7)
+    lean: VenRate.lower_masking_witness
+    module: Solution
+    status: proved
+  - source: C196 v0.3, p. 2, Lemma 3 Eq. (8)
+    lean: VenRate.finite_layer_separation
+    module: Solution
+    status: proved
+  - source: C196 v0.3, p. 4, Theorem 4 Eqs. (24)–(28)
+    lean: VenSplit.split_certificate
+    module: SolutionSplit
+    status: proved
+  - source: C196 v0.3, p. 4, Theorem 4 Eq. (27)
+    lean: VenSplit.split_integral
+    module: SolutionSplit
+    status: proved
+  - source: C196 v0.3, p. 4, Theorem 4 Eq. (28)
+    lean: VenSplit.reading_error
+    module: SolutionSplit
+    status: proved
+  - source: C196 v0.3, p. 6, Proposition 7 Eq. (35)
+    lean: VenMask.sphere_local_masking
+    module: SolutionMask
+    status: proved
