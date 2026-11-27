@@ -1,6 +1,6 @@
 # C196 v0.3 null-clock scan results
 
-[Read the manuscript](paper/C196_v0.3.pdf) · [Claim map](CLAIM_MAP.md)
+[Read the manuscript](https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf) · [Claim map](CLAIM_MAP.md)
 
 The three comparisons use separate parts of the manuscript's classical scalar
 observation model. Each row names the exact result and the main scope condition.

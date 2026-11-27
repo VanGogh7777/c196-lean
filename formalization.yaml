@@ -28,6 +28,7 @@ sources:
   authors:
   - name: Mark Gladden
   location: C196 v0.3 pp. 2, 4, and 6, Theorem 1, Corollary 2, Lemma 3, Theorem 4, and Proposition 7.
+  id: https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf
 - title: An algebraic quantization of gravity from the null cone
   authors:
   - name: Venkatesa Chandrasekaran
