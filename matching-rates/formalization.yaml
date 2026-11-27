@@ -17,8 +17,8 @@ classification:
   - 28A25
 sources:
 - title: 'Two-layer limits for null-clock scans with hidden focusing: quantitative separation and a calibrated three-read certificate'
-  type: original-proof
-  relationship: other
+  type: preprint
+  relationship: formalizes
   authors:
   - name: Mark Gladden
   id: https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf
