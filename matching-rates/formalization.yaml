@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Matching round-area rates for null-clock scans with hidden focusing
+  description: A two-sided class-gap rate and an explicit smooth common-profile upper witness for the
+    scalar two-layer scan on normalized Euclidean round area.
+  authors:
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MP
+  msc2020:
+  - 44A10
+  - 28A25
+sources:
+- title: 'Two-layer limits for null-clock scans with hidden focusing: quantitative separation and a calibrated three-read certificate'
+  type: original-proof
+  relationship: other
+  authors:
+  - name: Mark Gladden
+  id: https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf
+  location: C196 v0.3, §5, p. 5, Proposition 5 Eq. (31) and class-gap Eqs. (33)–(34).
+  note: The manuscript gives the matching rate and smooth upper witness. The formal proof uses a Cartesian
+    construction and leaves Appendix A's particular chart derivation analytic.
+- title: 'Weighted Finite Laplace Transform Operator: Spectral Analysis and Quality of Approximation by its Eigenfunctions'
+  authors:
+  - name: NourElHouda Bourguiba
+  - name: Abderrazek Karoui
+  type: preprint
+  id: https://arxiv.org/abs/1804.05207v1
+  location: C196 reference [3], arXiv v1 §3, Theorem 1, Eq. (25)
+  relationship: background
+  note: Spectral-decay context for the exponential kernel on finite intervals. The formal endpoint adds
+    the particular round-sphere energy functions and positive budget-constrained profiles.
+- title: Lower bounds for truncated Fourier and Laplace transforms
+  authors:
+  - name: Roy R. Lederman
+  - name: Stefan Steinerberger
+  type: article
+  id: https://doi.org/10.1007/s00020-017-2364-z
+  location: C196 reference [6], arXiv v1 §§2.1–2.2, Theorems 1–2
+  relationship: background
+  note: Transform stability and lower-bound context. The C196 comparison treats the exact two-layer
+    discrepancy and joins its lower estimate to a smooth common-profile upper witness.
+related_formalizations: []
+status:
+  scope: Two-sided broad and ambient-smooth class-gap rates on normalized round area and a smooth
+    same-profile witness at any fixed nonaligned angle.
+  sorry_count: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6.2 Sol
+    framework: OpenAI Codex and Lean 4
+  notes: Mark Gladden directed the work. AI produced the Lean proofs. The Solution uses the accepted
+    proof sources and the two standalone declarations are direct wrappers.
+fidelity:
+  divergences: Appendix A's chart derivation remains analytic. The formal proof uses a Cartesian
+    construction. The result fixes the positive strengths and separation scale.
+review:
+  status: Private preparation
+  reviewers: []
+  notes: The earlier Rate entry checks the lower bound and its witnessing read. This configuration
+    checks the two-sided rate on normalized round area and the explicit smooth upper witness.
+alignment:
+  statements:
+  - source: C196 v0.3, §5, p. 5, Eq. (34)
+    lean: C196Round.matching_round_class_rates
+    module: Solution
+    status: proved
+  - source: C196 v0.3, §5, p. 5, Proposition 5 Eq. (31)
+    lean: C196Round.smooth_round_common_profile_error
+    module: Solution
+    status: proved

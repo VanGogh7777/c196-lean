@@ -1,0 +1,30 @@
+name = "C196RoundRates"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "NativeProofs"
+roots = ["LeanPool.VenNullClock.VenMask.SphereModel", "LeanPool.VenNullClockRate.Geometry", "LeanPool.VenNullClockRate.Filter", "LeanPool.VenNullClockRate.Layer", "LeanPool.VenNullClockRate.Pole", "LeanPool.VenNullClockRate.Finite", "LeanPool.VenNullClockRate.Lower", "RoundAreaBridge", "RoundAreaUpperHemisphere", "VenRateUpperStrips", "RoundAreaCutoffInputs", "RoundAreaPositiveStrips", "VenRateUpperHeight", "VenRateUpperBump", "VenRateUpperBudget", "VenRateUpperTaylor", "VenRateUpperPositive", "VenRateUpperAssembly", "VenRateUpperPhysical", "VenRateUpperClassGap", "VenRateUpperRoundRates"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "JointModel"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"
