@@ -1,0 +1,67 @@
+version: v0.4
+project:
+  name: Exact local matching of a fixed finite menu of null-clock reads
+  description: Near a fixed nonaligned reference, a positive exponential-profile perturbation can match every
+    read in a fixed menu of distinct controls exactly under a finite full-support measure.
+  authors:
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MP
+  msc2020:
+  - 44A60
+  - 44A10
+sources:
+- title: 'Two-layer limits for null-clock scans with hidden focusing: quantitative separation and a calibrated
+    three-read certificate'
+  type: preprint
+  relationship: formalizes
+  authors:
+  - name: Mark Gladden
+  id: https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf
+  location: C196 v0.3, Section 6, p. 6, Proposition 7, Eq. (35).
+  note: The manuscript states exact matching for every control in the fixed finite menu at angles in a neighborhood
+    of the nonaligned reference.
+- title: 'The multidimensional truncated moment problem: The moment cone'
+  authors:
+  - name: Philipp J. di Dio
+  - name: Konrad Schmüdgen
+  type: article
+  id: https://doi.org/10.1016/j.jmaa.2022.126066
+  location: arXiv:1809.00584v1
+  relationship: background
+  note: Finite positive moment cone context for the finite-menu problem. The local masking proof uses the specific
+    spherical exponential image and Gram system.
+related_formalizations: []
+status:
+  scope: Proposition 7 with a fixed finite full-support measure, distinct controls, a nonaligned reference
+    and a constant reference profile strictly greater than one. The constructed profile is pointwise strictly
+    greater than one.
+  sorry_count: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6.2 Astra Ultra
+    framework: OpenAI Codex and Lean 4
+  notes: Mark Gladden directed the work. AI produced the Lean proofs. Canonical proof bytes and the producer's
+    reviewed Challenge are separately bound.
+fidelity:
+  divergences: The conclusion concerns nearby angles and a fixed finite menu. The matching-rate asymptotics,
+    the aligned boundary and the spacetime realization have separate scope.
+review:
+  status: Locally validated for submission
+  reviewers: []
+  notes: The exact existing Challenge and Solution passed the pinned source gate, strict local comparison,
+    and hosted mechanical preflight before this metadata refresh.
+alignment:
+  statements:
+  - source: C196 v0.3, p. 6, Proposition 7 Eq. (35)
+    lean: VenMask.sphere_local_masking
+    module: SolutionMask
+    status: proved

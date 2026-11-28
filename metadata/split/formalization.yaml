@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: A calibrated three-read alignment certificate for null-clock scans
+  description: Three calibrated exponential-integral reads recover alignment and give an explicit margin and
+    deterministic error bound under the supplied projection-moment law, one common floored profile and the
+    stated integrability assumptions.
+  authors:
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MP
+  msc2020:
+  - 44A10
+  - 26D15
+sources:
+- title: 'Two-layer limits for null-clock scans with hidden focusing: quantitative separation and a calibrated
+    three-read certificate'
+  type: preprint
+  relationship: formalizes
+  authors:
+  - name: Mark Gladden
+  id: https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf
+  location: C196 v0.3, Section 4, p. 4, Theorem 4, Eqs. (24)–(28).
+  note: The manuscript states the calibrated alignment equivalence, its explicit gap, the squared-exponential
+    integral identity and the deterministic three-read error estimate.
+- title: Divergences Induced by the Cumulant and Partition Functions of Exponential Families and Their Deformations
+    Induced by Comparative Convexity
+  authors:
+  - name: Frank Nielsen
+  type: article
+  id: https://doi.org/10.3390/e26030193
+  location: Section 4, Proposition 5
+  relationship: background
+  note: Midpoint Jensen-gap background for the exponential square in the three-read configuration.
+related_formalizations: []
+status:
+  scope: Theorem 4 with a supplied axis-projection moment law, one shared pointwise-floored profile, and integrability
+    of all three reads. The comparison includes the square identity and the deterministic error estimate.
+  sorry_count: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6.2 Astra Ultra
+    framework: OpenAI Codex and Lean 4
+  notes: Mark Gladden directed the work. AI produced the Lean proofs. Canonical proof bytes and the producer's
+    reviewed Challenge are separately bound.
+fidelity:
+  divergences: The projection-moment law is an explicit hypothesis. Identifying the law for normalized round
+    area, deriving the acquisition setup, and allowing unequal errors or strengths are separate manuscript
+    arguments.
+review:
+  status: Locally validated for submission
+  reviewers: []
+  notes: The exact existing Challenge and Solution passed the pinned source gate, strict local comparison,
+    and hosted mechanical preflight before this metadata refresh.
+alignment:
+  statements:
+  - source: C196 v0.3, p. 4, Theorem 4 Eqs. (24)–(28)
+    lean: VenSplit.split_certificate
+    module: SolutionSplit
+    status: proved
+  - source: C196 v0.3, p. 4, Theorem 4 Eq. (27)
+    lean: VenSplit.split_integral
+    module: SolutionSplit
+    status: proved
+  - source: C196 v0.3, p. 4, Theorem 4 Eq. (28)
+    lean: VenSplit.reading_error
+    module: SolutionSplit
+    status: proved
