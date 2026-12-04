@@ -1,0 +1,30 @@
+name = "C196FiniteMenu"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "NativeProofs"
+roots = ["LeanPool.VenNullClock.VenMask.SphereModel", "RoundAreaBridge", "C196DiagonalPatch", "C196FiniteMenu", "C196FiniteMenuConverse", "C196MenuCone", "C196TranscriptCone", "FiniteMenuSufficiency", "GroupedExponents", "VenMaskSmoothSign"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "MenuModel"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

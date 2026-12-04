@@ -1,0 +1,58 @@
+version: v0.4
+project:
+  name: Exact alignment classification for finite null-clock scan menus
+  description: >-
+    Characterizes when a fixed finite list of calibrated exponential reads distinguishes
+    aligned and nonaligned axes on normalized Euclidean round area for every pair of
+    independently chosen smooth profiles strictly above one.
+  authors:
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv: [math.MP]
+  msc2020: [44A10, 28A25]
+sources:
+- type: preprint
+  title: 'Two-layer limits for null-clock scans with hidden focusing: quantitative separation and a calibrated three-read certificate'
+  authors:
+  - name: Mark Gladden
+  id: https://raw.githubusercontent.com/VanGogh7777/c196-lean/4f45e33dc5376b362e13601adee77a0a76358387/paper/C196_v0.3.pdf
+  location: C196 v0.3, §6 p. 5, Proposition 6 and pp. 5–6 proof
+  relationship: formalizes
+  note: Both implications use the printed scalar sphere, measure and nuisance model.
+status:
+  scope: >-
+    The menu has distinct calibrated pairs. For each fixed aligned and nonaligned angle,
+    three distinct positions on one total-strength line are necessary and sufficient for
+    separation over independent smooth profiles strictly above one without a mass cap.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    framework: AbPh and Codex proof development
+    tool_setup: Lean 4.36.0 and pinned Mathlib
+  notes: The proof joins exact round-area strict convexity and smooth correction cone arguments.
+review:
+  status: agent-reviewed
+  notes: The complete joined proof was checked against §6 and the normalized round-area model.
+alignment:
+  statements:
+  - source: C196 v0.3, §6 p. 5, Proposition 6
+    lean: C196Round.alignment_in_fixed_finite_menu
+    module: Solution
+    status: proved
+related_formalizations:
+- id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000023&version=1
+  relationship: builds-on
+  note: The centered three-read certificate supplies a quantitative margin under a projection-moment law.
+- id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000027&version=1
+  relationship: builds-on
+  note: The nearby-angle result studies equality to a nonaligned reference for arbitrary distinct reads.
+- id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000070&version=1
+  relationship: related
+  note: The two-layer rate uses a different experiment and a mass budget.
